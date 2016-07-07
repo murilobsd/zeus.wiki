@@ -1,2 +1,3 @@
-* Instalação Zeus
-* Instalação Mongo
+**Instalação**
+* Zeus
+* Dependências
