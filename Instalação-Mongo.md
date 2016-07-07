@@ -1,3 +1,5 @@
+O mongo não é uma dependência do zeus, mas sim para os projetos que são gerados.
+
 Linux
 -----
 
