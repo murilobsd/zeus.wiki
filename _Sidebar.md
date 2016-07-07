@@ -1,5 +1,5 @@
 **Instalação**
-* Zeus
+* [Zeus](Instalacao-Zeus)
 * [Dependências](Instalação-Mongo)
 
 **Configurações**
