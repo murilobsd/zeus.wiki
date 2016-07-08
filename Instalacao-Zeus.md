@@ -1,9 +1,9 @@
 #Instalação do zeus
 
 Instalação do Zeus Para você instalar o **zeus**, primeiro selecione seu sistema:
-- [Linux](#Linux)
-- [Mac](#Mac)
-- [Windows](#Windows)
+- [Linux](#linux)
+- [Mac](#mac)
+- [Windows](#windows)
 
 **Requisitos básicos**
 
