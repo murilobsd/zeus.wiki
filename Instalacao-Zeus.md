@@ -33,13 +33,13 @@ Se não tiver o python instalado é só instalar pelo gerenciador de pacotes do 
     sudo zypper install python3
 ```
 
-Para instalar o **zeus** é recomendavel que você baixe direto do [repositório oficial](https://github.com/murilobsd/zeus) | **Versão de Desenvolvimento**
+Para instalar o **zeus** é recomendável que você baixe direto do [repositório oficial](https://github.com/murilobsd/zeus) | **Versão de Desenvolvimento**
 
 ```
     git clone https://github.com/murilobsd/zeus.git
 ```
 
-ou se preferir uma **versão estavel**
+ou se preferir uma **versão estável**
 ```
     pip install -U zeus-lab804
 ```
@@ -63,12 +63,12 @@ Entrar na pasta do projeto
     cd zeus
 ```
 
-Instalar todas as dependencias do zeus
+Instalar todas as dependências do zeus
 ```
     python setup.py install --force
 ```
 
-Pronto o **zeus** ja está instalado no seu Sistema ;D
+Pronto o **zeus** já está instalado no seu Sistema ;D
 
 Mac
 -----
@@ -78,13 +78,13 @@ Verificar se você ja tem o python instalado.
     python --version
 ```
 
-Para instalar o **zeus** é recomendavel que você baixe direto do [repositório oficial](https://github.com/murilobsd/zeus) | **Versão de Desenvolvimento**
+Para instalar o **zeus** é recomendável que você baixe direto do [repositório oficial](https://github.com/murilobsd/zeus) | **Versão de Desenvolvimento**
 
 ```
     git clone https://github.com/murilobsd/zeus.git
 ```
 
-ou se preferir uma **versão estavel**
+ou se preferir uma **versão estável**
 ```
     pip install -U zeus-lab804
 ```
@@ -102,31 +102,31 @@ Entrar na pasta do projeto
     cd zeus
 ```
 
-Instalar todas as dependencias do zeus
+Instalar todas as dependências do zeus
 ```
     python setup.py install --force
 ```
 
-Pronto o **zeus** ja está instalado no seu Sistema ;D
+Pronto o **zeus** já está instalado no seu Sistema ;D
 
 Windows
 -----
 
-Instalar o python 3.+ no windows baixar o pythonpor [**este link**](https://www.python.org/ftp/python/3.5.2/python-3.5.2.exe)
+Instalar o python 3.+ no windows baixar o python por [**este link**](https://www.python.org/ftp/python/3.5.2/python-3.5.2.exe)
 e instalar normalmente
 
-Verificar se o python foi instalado com Exito
+Verificar se o python foi instalado com êxito
 ```
     python --version
 ```
 
-Para instalar o **zeus** é recomendavel que você baixe direto do [repositório oficial](https://github.com/murilobsd/zeus) | **Versão de Desenvolvimento**
+Para instalar o **zeus** é recomendável que você baixe direto do [repositório oficial](https://github.com/murilobsd/zeus) | **Versão de Desenvolvimento**
 
 ```
     git clone https://github.com/murilobsd/zeus.git
 ```
 
-ou se preferir uma **versão estavel**
+ou se preferir uma **versão estável**
 ```
     pip install -U zeus-lab804
 ```
@@ -140,9 +140,11 @@ Entrar na pasta do projeto
     cd zeus
 ```
 
-Instalar todas as dependencias do zeus
+Instalar todas as dependências do zeus
 ```
     python setup.py install --force
 ```
 
 Pronto o **zeus** ja está instalado no seu Sistema ;D
+
+**agora é hora de mudar o mundo ;D**
