@@ -4,3 +4,4 @@
 
 **Configurações**
 * [Email](E-mail)
+* [Alterando Logo](Logo)
