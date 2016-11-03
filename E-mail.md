@@ -24,16 +24,4 @@ Segue em ordem o que cada linha faz:
 * Usuario de Login
 * Senha do E-mail
 
-
-
-```
-self.SECURITY_LOGIN_WITHOUT_CONFIRMATION = True
-self.SECURITY_CONFIRMABLE = False
-self.SECURITY_REGISTERABLE = True
-self.SECURITY_RECOVERABLE = True
-self.SECURITY_TRACKABLE = True
-self.SECURITY_CHANGEABLE = True
-self.SECURITY_SEND_REGISTER_EMAIL = False
-```
-
-
+Basta alterar essas linhas de acordo com suas configurações do e-mail
